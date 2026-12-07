@@ -1,6 +1,6 @@
 #!/bin/sh
-# Builds Revu.app, installs it to ~/Applications, links the `revu` launcher into ~/.local/bin,
-# and installs the Claude Code skill into ~/.claude/skills/revu.
+# Builds Revu.app, installs it to ~/Applications, and links the `revu` launcher into ~/.local/bin.
+# The agent skill lives in schneidenbach/skills: npx skills@latest add schneidenbach/skills
 set -e
 cd "$(dirname "$0")/.."
 
@@ -22,8 +22,4 @@ case ":$PATH:" in
     *) echo "warning: $HOME/.local/bin is not on your PATH" >&2 ;;
 esac
 
-mkdir -p "$HOME/.claude/skills"
-rm -rf "$HOME/.claude/skills/revu"
-cp -R skill/revu "$HOME/.claude/skills/revu"
-
-echo "Installed: ~/Applications/Revu.app, ~/.local/bin/revu, ~/.claude/skills/revu"
+echo "Installed: ~/Applications/Revu.app, ~/.local/bin/revu"

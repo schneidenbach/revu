@@ -57,7 +57,7 @@ In `~/Library/Application Support/revu/`. Every submitted review is kept in `rev
 ⌘1 / ⌘2 switch between Changes and File, ⌘R refreshes, ⌘+ / ⌘− / ⌘0 change the text size, ⇧⌘↩ finishes the review, ⇧⌘O opens the file in your editor, ⌘↩ saves a comment (Esc cancels). With focus outside a text field: `j` / `k` next or previous file, `n` / `p` next or previous change, Space marks the file viewed and moves on.
 
 **How do I build it from source?**
-You need macOS 14 or later and Swift 6 (Xcode or just the Command Line Tools). `scripts/install.sh` builds Revu.app, copies it to `~/Applications`, links `~/.local/bin/revu` and installs the Claude Code skill from `skill/revu`. `scripts/build-app.sh` only builds `build/Revu.app`. Run the tests with `scripts/test.sh`: with only the Command Line Tools selected, a plain `swift test` can't find the Swift Testing framework and runs nothing, so the script passes its location; with Xcode it is just `swift test`.
+You need macOS 14 or later and Swift 6 (Xcode or just the Command Line Tools). `scripts/install.sh` builds Revu.app, copies it to `~/Applications`, and links `~/.local/bin/revu`. `scripts/build-app.sh` only builds `build/Revu.app`. Run the tests with `scripts/test.sh`: with only the Command Line Tools selected, a plain `swift test` can't find the Swift Testing framework and runs nothing, so the script passes its location; with Xcode it is just `swift test`.
 
 **License?**
 MIT, see [LICENSE](LICENSE).
